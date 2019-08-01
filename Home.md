@@ -27,7 +27,12 @@ paradigma lógico: El mundo se modela con acciones y reglas.
 Paradigma orientado a objetos: El mundo real se modela a objetos.
 
 Características del paradigma orientado a objetos:
--
+
+-Se construyen programas con el paradigma orientado a objetos.
+
+-Los modelos son similares a como se describe el mundo real.
+
+-Se definen atributos y comportamientos(métodos) para los objetos, y que puedan interactuar entre si para resolver el problema.
 
 "First Class Citizen: Tiene todos los atributos"
 
