@@ -1,0 +1,31 @@
+Algunos conceptos de POO son: abstracción, métodos, encapsulación, clases, atributos, instancias, polimorfismo y herencia.
+
+**Instancia**:
+Atributo(variable) creada a partir de una clase, las instancias son entidades separadas.
+
+**Herencia**:
+Una clase hija que hereda todas las características de la clase padre.
+
+**Abstracción**:
+Se utiliza solo una parte de un objeto o clase, además permite definir objetos que representan conceptos abstractos; (Ej. Ver una situación y analizarla desde otro punto de vista) "No es una representación precisa de la realidad".
+
+**Encapsulación**:
+Se trata como de guardar las características dentro de una caja, es muy parecido a ocultar.
+
+**Polimorfismo**:
+Un objeto puede actuar de diferente manera dependiendo de los parámetros.
+
+
+
+Notas:
+
+* La clase padre también puede llamarse clase base o super clase.
+
+* La clase hija puede llamarse subclase.
+
+* > Antes de comenzar un programa es importante realizar un diagrama o bosquejo.<
+
+
+**Base de una clase**
+
+Public class (Se usa publico para comunicacion con las otras funciones) "nombre", extends(Hereda) "nombre", implements(Para estandarizar nombres) métodos. 
