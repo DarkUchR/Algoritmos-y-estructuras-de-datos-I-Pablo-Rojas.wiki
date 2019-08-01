@@ -13,15 +13,23 @@ Podemos utilizar objetos para crear objetos más complejos, y así sucesivamente
 26/07/2019
 
 **Paradigma**
+
 Ejemplo típico, patrón o modelos de algo.
+
 Paradigma de programación: Es un estilo fundamental de la programación.
+
 Paradigma funcional: Se ve el mundo real modelado en funciones matemáticas.
+
 Paradigma imperativo: El mundo real se modela como pasos, comandos y estructuras.
+
 paradigma lógico: El mundo se modela con acciones y reglas.
+
 Paradigma orientado a objetos: El mundo real se modela a objetos.
+
 Características del paradigma orientado a objetos:
 -
 
 "First Class Citizen: Tiene todos los atributos"
+
 "C# y Java tienen sintaxis similar"
 
