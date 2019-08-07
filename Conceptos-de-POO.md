@@ -4,7 +4,7 @@ Algunos conceptos de POO son: abstracción, métodos, encapsulación, clases, at
 Atributo(variable) creada a partir de una clase, las instancias son entidades separadas.
 
 **Herencia**:
-Una clase hija que hereda todas las características de la clase padre.
+Una clase hija que hereda todas las características de la clase padre. Funciona para reutilizar el código, pero no se utiliza a mucha profundidad, solamente 2 o 1 nivel.
 
 **Abstracción**:
 Se utiliza solo una parte de un objeto o clase, además permite definir objetos que representan conceptos abstractos; (Ej. Ver una situación y analizarla desde otro punto de vista) "No es una representación precisa de la realidad".
@@ -13,7 +13,7 @@ Se utiliza solo una parte de un objeto o clase, además permite definir objetos 
 Se trata como de guardar las características dentro de una caja, es muy parecido a ocultar.
 
 **Polimorfismo**:
-Un objeto puede actuar de diferente manera dependiendo de los parámetros.
+Un objeto puede actuar de diferente manera dependiendo de los parámetros. Trata objetos diferentes como si fueran el mismo.
 
 
 
