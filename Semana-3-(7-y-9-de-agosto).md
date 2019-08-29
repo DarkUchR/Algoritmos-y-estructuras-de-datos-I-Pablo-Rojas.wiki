@@ -17,8 +17,6 @@ Se trata como de guardar las características dentro de una caja, es muy parecid
 **Polimorfismo**:
 Un objeto puede actuar de diferente manera dependiendo de los parámetros. Trata objetos diferentes como si fueran el mismo.
 
-9/08/19
-
 **Base de una clase**
 
 Public class (Se usa publico para comunicacion con las otras funciones) "nombre", extends(Hereda) "nombre", implements(Para estandarizar nombres) métodos. 
@@ -37,5 +35,32 @@ Notas:
 * La clase hija puede llamarse subclase.
 
 * > Antes de comenzar un programa es importante realizar un diagrama o bosquejo.<
+
+9/08/19
+
+**Generalidades de Java**
+
+Fue creado en 1997, tiene como principal característica que es orientado a objetos y además tiene un gran portabilidad en plataformas.
+
+Características
+
+1. Dentro del método main se utiliza el código a ejecutar.
+
+2. El método main aunque se encuentre dentro de una clase, se maneja como una clase diferente.
+
+3. Luego de escribir el programa se guarda en un archivo .java
+
+
+**Operadores aritméticos**
+
+* Sumas, restas, multiplicación, módulo(residuo) y división
+
+**Operadores de asignación**
+
+* Suma(+=), resta(-=), multiplicación(*=), división(/=) y módulo(%=).
+
+
+
+
 
 
