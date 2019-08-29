@@ -1,6 +1,6 @@
 Bienvenidos a los apuntes de la asignatura Algoritmos y estructuras de Datos I del Instituto Tecnológico de Costa Rica.
 
-24/07/2019
+24/07/19
 
 **Programación Orientada a Objetos**
 Un elemento es una instancia de una clase, la clase es el molde y el objeto tiene comportamientos y atributos. Cada objeto usa las características de las clases más las propias.
@@ -10,7 +10,7 @@ Un objeto posee atributos y comportamientos, y deben tener al menos uno de cada 
 **Objetos involucrados**
 Podemos utilizar objetos para crear objetos más complejos, y así sucesivamente.
 
-26/07/2019
+26/07/19
 
 **Paradigma**
 
