@@ -59,6 +59,48 @@ Características
 
 * Suma(+=), resta(-=), multiplicación(*=), división(/=) y módulo(%=).
 
+**Operadores relacionales**
+
+* menorque(<), mayorque(>), igualdad(==), diferentes(!=), mayorigualque(>=), menorigualque(<=).
+
+**Operadores lógicos**
+
+* y(&&), o(||), no(!), y_binario(&), o_binario(|).
+
+> Se utiliza Bitwise para aprender a utilizar operadores binarios.
+
+**Operadores unarios**
+
+* +, -, instanceof("objeto" instanceof "Clase").
+
+**Operadores incrementales**
+
+* aumento(++), decremento(--).
+
+**Operador de concatenación**
+
+* +.
+
+
+**Modificadores de nivel de acceso**
+
+1. Public: (Clase, Paquete, Subclase, Mundo).
+
+2. Protected: (Clase, Paquete, Subclase).
+
+3. Sin modificador: (Clase, Paquete).
+
+4. Private: (Clase).
+
+**Notas**
+
+_El tipo se mantiene durante todo el programa_
+
+_La identación no es tan importante (usar por buenas prácticas de programación)_ 
+
+_Para usar un javadocs se usa **/_
+
+_El ciclo do while ejecuta las acciones al menos una vez mientras que el while si no se cumple la condición al principio no se ejecuta ni un vez_
 
 
 
