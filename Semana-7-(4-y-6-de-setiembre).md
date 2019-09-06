@@ -120,3 +120,15 @@
 **Instrucciones constantes de tiempo**
 
 * Operaciones basicas aritméticas, operaciones bitwise, operadores lógicos, saltos(retorna valores, llamadas de métodos, y asignaciones(accesos a estructuras indexeadas)
+
+**Peor, mejor y promedio**
+
+1. El mejor caso es usar mínimos recursos.
+
+2. El peor caso es el que mayor usa los recursos.
+
+3. El caso promedio es en el que se usan los recursos necesarios.
+
+**Big-O Notación**
+
+* El trabajo puede ser calculado como función del tamaño de entrada del algoritmo. Es posible expresar una aproximación de esta función usando una notación matemática llamada orden y magnitud de Big-o.
