@@ -14,7 +14,7 @@ _Selection sort_
 
 1. Encuentre el nombre que viene primero en orden alfabético y coloquelo en otra lista.
 
-2.Tache ese elemento de la lista antigua.
+2. Tache ese elemento de la lista antigua.
 
 3. Continué el ciclo hasta que queden todos los elementos de la lista en la nueva lista ordenados.
 
