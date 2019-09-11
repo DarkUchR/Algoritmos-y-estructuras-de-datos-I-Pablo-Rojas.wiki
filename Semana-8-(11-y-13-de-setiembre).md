@@ -21,3 +21,5 @@ _Selection sort_
 * consideración de espacio, mover hacia una segunda lista necesitaría de más espacio, un leve ajuste implica un intercambio de elementos
 
 ![Ejemplo selection sort](https://www.myassignmenthelp.net/images/selection-sort-example-1.jpg)
+
+__
