@@ -37,3 +37,17 @@ _Bubble sort_
 5. Cuando se ordena la primer vez, se vuelve a repetir todo el proceso desde comparar el 0 y el 1.
 
 ![Ejemplo de Bubble sort](https://procomsys.files.wordpress.com/2018/06/bubblesort.png)
+
+_Insertion sort_
+
+*Va comparando el más pequeño, si el siguiente es más pequeño no se cuenta de nuevo, se resuelve:
+
+1. Compara el 0 y el 1.
+
+2. Los mueve en caso de tener que hacerlo, empieza a comparar con el 1 y el 2.
+
+3. Así sucesivamente hasta que empieza desde un indice muy alto debido a que ya varios están acomodados y no hay más pequeños.
+
+4. Es más rápido que el bubble sort.
+
+![Ejemplo de insertion sort](https://cdncontribute.geeksforgeeks.org/wp-content/uploads/insertionsort.png)
