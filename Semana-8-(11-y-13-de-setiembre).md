@@ -22,4 +22,18 @@ _Selection sort_
 
 ![Ejemplo selection sort](https://www.myassignmenthelp.net/images/selection-sort-example-1.jpg)
 
-__
+_Bubble sort_
+
+* Ordena el par de la lista pero solamente con el de la par, se inicia con la izquierda, se resuelve:
+
+1. Empieza comparando la posicion 0 y 1.
+
+2. Si el de la posicion 0 es más alto que el del 1 entonces se cambian, sino no se hace nada.
+
+3. Seguidamente se suma 1 en cada posición y se compara.
+
+4. Se repite el ciclo hasta finalizar.
+
+5. Cuando se ordena la primer vez, se vuelve a repetir todo el proceso desde comparar el 0 y el 1.
+
+![Ejemplo de Bubble sort](https://procomsys.files.wordpress.com/2018/06/bubblesort.png)
