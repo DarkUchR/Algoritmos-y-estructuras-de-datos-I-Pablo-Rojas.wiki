@@ -44,10 +44,27 @@ _Insertion sort_
 
 1. Compara el 0 y el 1.
 
-2. Los mueve en caso de tener que hacerlo, empieza a comparar con el 1 y el 2.
+2. Los mueve en caso de tener que hacerlo, empieza a comparar con el 1 y el 2. Luego si el 2 fue menor que el 1, se devuelve a comparar el que ahora esta en la posición 1 con el de la posición 0.
 
 3. Así sucesivamente hasta que empieza desde un indice muy alto debido a que ya varios están acomodados y no hay más pequeños.
 
 4. Es más rápido que el bubble sort.
 
 ![Ejemplo de insertion sort](https://cdncontribute.geeksforgeeks.org/wp-content/uploads/insertionsort.png)
+
+
+13/09/19
+
+**Shell Sort**
+
+* Está basado en el insertion sort, pero añade nuevas características que afectan enormemente su productividad, es buen algoritmo para arrays o listas de tamaño mediano. Se resuelve:
+
+1. Dividimos la lista o el array en 2.
+
+2. Utiliza el primer elemento y el primero de la división hecha, así sucesivamente.
+
+3. Los va intercambiando conforme al tamaño.
+
+4. Al final compara de derecha a izquierda directamente hasta que quede completamente ordenada, puede pasarla varias veces en este método.
+
+![Ejemplo de shell sort](https://3.bp.blogspot.com/-AS16bn7LvNU/Vld6CbE0jsI/AAAAAAAAA_Y/ig2BD4Ojgls/s1600/metodo-de-ordenamiento-shell.jpg)
